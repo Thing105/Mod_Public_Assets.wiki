@@ -45,7 +45,7 @@ After selecting a status and firing at a dino with free LevelUp points, the sele
 <img width="102" height="106" alt="Screenshot 2025-11-29 164001" src="https://github.com/user-attachments/assets/645416f6-7c4b-4b23-b032-c3583ae78594" />    
  
 This ammo is only available with cheat. If the DinoGun is equipped with it, the color of a dino can be changed, but only for dinos that are in the same tribe.  
-Find spawncode [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino/_edit#spawncodes)   
+Find spawncode [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino#spawncodes)   
 
 When GCM is activated, any dino can be colored.
 ***
