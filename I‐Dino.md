@@ -36,10 +36,12 @@ Engramm for advance Server Settings: `/I-Dino/EngramEntries/EngramEntry_DinoGun.
    
 The DinoGun have two different function depending on the ammo used.   
 
-### LevelUp (default ammo)
+### LevelUp 
+(default ammo)  
 After selecting a status and firing at a dino with free LevelUp points, the selected status will be filled with the available LevelUp points. No ammon is used.
 
-### ColorAmmo (not cratable or grindable)   
+### ColorAmmo
+(not cratable or grindable)   
 <img width="102" height="106" alt="Screenshot 2025-11-29 164001" src="https://github.com/user-attachments/assets/645416f6-7c4b-4b23-b032-c3583ae78594" />    
  
 This ammo is only available with cheat. If the DinoGun is equipped with it, the color of a dino can be changed, but only for dinos that are in the same tribe.  
@@ -47,7 +49,35 @@ This ammo is only available with cheat. If the DinoGun is equipped with it, the 
 When GCM is activated, any dino can be colored.
 ***
 # Settings
-> To open the settings, you must have GCM on. You can access the settings from the multi-use of any pillar.
+> To open the settings, you must have GCM on. You can access the settings from the multi-use of any pillar.   
+Basically there are to different kind of "Dinolist" both of them can be uploaded to GitHub for share within cluster:
+1. Dinolist or Baselist -> that is a complete list on Dinos where you pick your dino on Admin direct spawn or in Pillar settings  
+2. Pillarlist or Settinglist -> that list include all of your custom dinosettings for each pillar    
+
+Other Settings like GitHub settings are only saved on particular server they will **NOT** send to GitHub.
+
+### Pillar Settings   
+> You can set for each Pillar your own possible dinos and preference for spawning and calculated Status values on spawn. Only added dinos will appear on create a dino on pillar.
+* General: In the General Settings, you can set global settings that apply to the entire Pillar.  
+* Add Dino:  This allows you to add dinos to the selection in the Pillar, and you can also add new dinos there.
+* Clear: Empty your selection in the Pillar    
+<img width="750" height="294" alt="Screenshot 2025-11-29 173131" src="https://github.com/user-attachments/assets/127377a7-da69-49c7-93fa-4f292e7316c4" />
+
+### Dino Settings
+After adding a dino to the Pillar you can set settings on each dino also agains the General Settings.   
+The Green Icon shows its a tameable dino ifs red is not tameable, the egg shows you can spawn as egg on Wild pillars.  
+On the right side you can remove a single dino from selection.    
+<img width="754" height="52" alt="Screenshot 2025-11-29 181637" src="https://github.com/user-attachments/assets/50b80079-82ab-4e06-80f7-fb29a8097206" />   
+ 
+### Base Settings
+These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here.   
+<img width="1540" height="800" alt="Screenshot 2025-11-29 185547" src="https://github.com/user-attachments/assets/f0690d82-02de-470e-ace6-3473fa49cb51"/>
+
+The presets in the red box in the image above allow you to save three different repositories or one repository and different folders or file names.  
+With the upload, download and upload Dino List functions, your open settings are uploaded to GitHub even if they have not yet been saved.  
+To set up your own repository, see [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino/_edit#github-implementation).
+
+
 
 
 ***
