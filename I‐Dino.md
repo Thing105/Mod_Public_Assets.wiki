@@ -71,7 +71,7 @@ On the right side you can remove a single dino from selection.
  
 ### Base Settings
 > These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here.   
-<img width="1540" height="600" alt="Screenshot 2025-11-29 185547" src="https://github.com/user-attachments/assets/f0690d82-02de-470e-ace6-3473fa49cb51"/>
+<img width="1200" height="600" alt="Screenshot 2025-11-29 185547" src="https://github.com/user-attachments/assets/f0690d82-02de-470e-ace6-3473fa49cb51"/>
 
 The presets in the red box in the image above allow you to save three different repositories or one repository and different folders or file names.  
 With the upload, download and upload Dino List functions, your open settings are uploaded to GitHub even if they have not yet been saved.  
