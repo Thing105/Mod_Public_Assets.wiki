@@ -1,7 +1,7 @@
 # Overview
 > Pillars are not taken any damage and can only pick up its not possible to destroy or grind them. Also not craftable.  
 
-## I-Dino Pillars
+## Pillars
 There are four different types of pillars that you can fill in according to your own preferences. The base pillars are available in two versions: with and without colour selection.   
 
 ### Normal   
