@@ -45,9 +45,13 @@ After selecting a status and firing at a dino with free LevelUp points, the sele
 This ammo is only available with cheat. If the DinoGun is equipped with it, the color of a dino can be changed, but only for dinos that are in the same tribe.  
 
 When GCM is activated, any dino can be colored.
+***
+# Settings
+> To open the settings, you must have GCM on. You can access the settings from the multi-use of any pillar.
 
 
 ***
+
 # GitHub implementation
 You find on Base Settings the opportunity to connect with **your own public repo** on GitHub.  
 
