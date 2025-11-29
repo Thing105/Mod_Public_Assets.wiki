@@ -2,6 +2,22 @@
 
 
 ***
+# GitHub implementation
+You find on Base Settings the opertunity to connect with **your own public repo** on GitHub.  
+> Please inform your self about using GitHub that is only a simple introduction for help you using the feature in my Mod.
+
+1. Create your own GitHub account
+2. Create a **public** repository 
+3. _Optional create a Folder in your Branch_
+4. Generate personal access Token -> https://github.com/settings/personal-access-tokens    
+Check the experience default is very short time.   
+Set Permission for your Token to your repo to that:
+<img width="884" height="406" alt="tokenPermission" src="https://github.com/user-attachments/assets/a9dc307e-db3c-41cb-bc87-4dbcc615cbbf" />
+
+
+
+***
+
 
 # Spawncodes
 
