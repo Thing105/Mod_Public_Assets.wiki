@@ -45,6 +45,7 @@ After selecting a status and firing at a dino with free LevelUp points, the sele
 <img width="102" height="106" alt="Screenshot 2025-11-29 164001" src="https://github.com/user-attachments/assets/645416f6-7c4b-4b23-b032-c3583ae78594" />    
  
 This ammo is only available with cheat. If the DinoGun is equipped with it, the color of a dino can be changed, but only for dinos that are in the same tribe.  
+Find spawncode [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino/_edit#spawncodes)   
 
 When GCM is activated, any dino can be colored.
 ***
@@ -56,7 +57,7 @@ Basically there are to different kind of "Dinolist" both of them can be uploaded
 
 Other Settings like GitHub settings are only saved on particular server they will **NOT** send to GitHub.
 
-### Pillar Settings   
+## Pillar Settings   
 > You can set for each Pillar your own possible dinos and preference for spawning and calculated Status values on spawn. Only added dinos will appear on create a dino on pillar.
 * General: In the General Settings, you can set global settings that apply to the entire Pillar.  
 * Add Dino:  This allows you to add dinos to the selection in the Pillar, and you can also add new dinos there.
@@ -67,11 +68,23 @@ Other Settings like GitHub settings are only saved on particular server they wil
 > After adding a dino to the Pillar you can set settings on each dino also agains the General Settings.   
 The Green Icon shows its a tameable dino ifs red is not tameable, the egg shows you can spawn as egg on Wild pillars.  
 On the right side you can remove a single dino from selection.    
-<img width="754" height="52" alt="Screenshot 2025-11-29 181637" src="https://github.com/user-attachments/assets/50b80079-82ab-4e06-80f7-fb29a8097206" />   
+<img width="754" height="52" alt="Screenshot 2025-11-29 181637" src="https://github.com/user-attachments/assets/50b80079-82ab-4e06-80f7-fb29a8097206" />    
+  
+### Status Calculation Settings  
+> The total number of status points may not exceed the total level minus one. Otherwise no dino will be spawned.   
+> Settings for assigning status values can be configured for Normal, Advance and Event Pillar.
+> In Wild Pillars, Qty. Stats can be used to define the number of prioritized stats.   
+
+<img width="852" height="413" alt="Screenshot 2025-11-29 201901" src="https://github.com/user-attachments/assets/0be3916e-930d-4d6a-9341-6e08ac98cd68" />  
  
-### Base Settings
-> These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here.   
-<img width="1200" height="600" alt="Screenshot 2025-11-29 185547" src="https://github.com/user-attachments/assets/f0690d82-02de-470e-ace6-3473fa49cb51"/>
+* Qty. Stats= Number of Dino statuses that can be selected. If 0, then no status can be selected.
+* Selection max. points= Quantity assigned when selecting a status.
+* Stages= The stages can be used to control a reduction after selecting a status. At chosen Stat specifies after how many selected statuses the stage takes effect, Reduce Points is the number by which the maximum points are reduced. The reduced value is then the new maximum points value.   
+
+ 
+## Base Settings
+> These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here. 
+<img width="1202" height="596" alt="Screenshot 2025-11-29 231010" src="https://github.com/user-attachments/assets/6d604c3f-e927-4b4f-86e3-89d5fe98736e" />   
 
 The presets in the red box in the image above allow you to save three different repositories or one repository and different folders or file names.  
 With the upload, download and upload Dino List functions, your open settings are uploaded to GitHub even if they have not yet been saved.  
@@ -86,11 +99,14 @@ The "Download" button downloads the settings from the current preset (red box at
 
 > There are no delays when downloading directly via the user interface.   
 
-### Status Calculation Settings  
-Settings for assigning status values can be configured for Normal, Advance and Event Pillar.
+***
 
-
-
+# Cryo selection
+> You can find the selection for the cryo of your choice in the Base Settings.   
+The following Cryos are currently supported:
+* Vanilla Cryo= Fully supported
+* Dinoball from Dino Depot [see here](https://www.curseforge.com/ark-survival-ascended/mods/dino-depot)= Partly supported   
+Vanilla Cryo is enforced when special settings are set for the Event Pillar and when Alpha and Boss Dinos are issued.
 
 ***
 
