@@ -88,7 +88,7 @@ On the right side you can remove a single dino from selection.
 
 The presets in the red box in the image above allow you to save three different repositories or one repository and different folders or file names.  
 With the upload, download and upload Dino List functions, your open settings are uploaded to GitHub even if they have not yet been saved.  
-To set up your own repository, see [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino/_edit#github-implementation).  
+To set up your own repository, see [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino#github-implementation).  
 > To set the token, you must first press "Show".   
 
 The "Set Import from Preset" button in the green box in the image above creates the raw link address to the corresponding commits from GitHub. These are read in at startup to apply the settings for the server/game state. No token is required to read them.    
