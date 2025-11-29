@@ -3,7 +3,7 @@
 
 ***
 # GitHub implementation
-You find on Base Settings the opertunity to connect with **your own public repo** on GitHub.  
+You find on Base Settings the opportunity to connect with **your own public repo** on GitHub.  
 > Please inform your self about using GitHub that is only a simple introduction for help you using the feature in my Mod.
 
 1. Create your own GitHub account
@@ -14,7 +14,7 @@ Check the experience default is very short time.
 Set Permission for your Token to your repo to that:
 <img width="884" height="406" alt="tokenPermission" src="https://github.com/user-attachments/assets/a9dc307e-db3c-41cb-bc87-4dbcc615cbbf" />
 
-
+> Public repo means that anyone can see what you commit there, but only with your account or a personal access token can anyone make changes. Be careful who you give your token to.
 
 ***
 
