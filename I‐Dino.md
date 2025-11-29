@@ -2,7 +2,7 @@
 > Pillars are not taken any damage and can only pick up its not possible to destroy or grind them. Also not craftable.  
 
 ## Pillars
-There are four different types of pillars that you can fill in according to your own preferences. The base pillars are available in two versions: with and without colour selection.   
+> There are four different types of pillars that you can fill in according to your own preferences. The base pillars are available in two versions: with and without colour selection.   
 
 ### Normal   
 * Output= Tamed Dino (in any case also Alpha and Boss Dinos) with saddle when exist    
