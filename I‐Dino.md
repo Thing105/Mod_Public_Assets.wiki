@@ -64,18 +64,30 @@ Other Settings like GitHub settings are only saved on particular server they wil
 <img width="750" height="294" alt="Screenshot 2025-11-29 173131" src="https://github.com/user-attachments/assets/127377a7-da69-49c7-93fa-4f292e7316c4" />
 
 ### Dino Settings
-After adding a dino to the Pillar you can set settings on each dino also agains the General Settings.   
+> After adding a dino to the Pillar you can set settings on each dino also agains the General Settings.   
 The Green Icon shows its a tameable dino ifs red is not tameable, the egg shows you can spawn as egg on Wild pillars.  
 On the right side you can remove a single dino from selection.    
 <img width="754" height="52" alt="Screenshot 2025-11-29 181637" src="https://github.com/user-attachments/assets/50b80079-82ab-4e06-80f7-fb29a8097206" />   
  
 ### Base Settings
-These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here.   
-<img width="1540" height="800" alt="Screenshot 2025-11-29 185547" src="https://github.com/user-attachments/assets/f0690d82-02de-470e-ace6-3473fa49cb51"/>
+> These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here.   
+<img width="1540" height="600" alt="Screenshot 2025-11-29 185547" src="https://github.com/user-attachments/assets/f0690d82-02de-470e-ace6-3473fa49cb51"/>
 
 The presets in the red box in the image above allow you to save three different repositories or one repository and different folders or file names.  
 With the upload, download and upload Dino List functions, your open settings are uploaded to GitHub even if they have not yet been saved.  
-To set up your own repository, see [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino/_edit#github-implementation).
+To set up your own repository, see [here](https://github.com/Thing105/Mod_Public_Assets/wiki/I%E2%80%90Dino/_edit#github-implementation).  
+> To set the token, you must first press "Show".   
+
+The "Set Import from Preset" button in the green box in the image above creates the raw link address to the corresponding commits from GitHub. These are read in at startup to apply the settings for the server/game state. No token is required to read them.    
+
+> It may take a moment, approximately 5-10 minutes, for the uploaded content to be available via the raw address.   
+
+The "Download" button downloads the settings from the current preset (red box at the top). No token is required for this, but the preset fields must be filled in correctly.   
+
+> There are no delays when downloading directly via the user interface.   
+
+### Status Calculation Settings  
+Settings for assigning status values can be configured for Normal, Advance and Event Pillar.
 
 
 
