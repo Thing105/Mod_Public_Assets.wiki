@@ -159,4 +159,23 @@ For presetup your server instance you can use the following options:
 `SettingsImportURL="yourURL"`   -> Must be raw. address to GitHub which contains specific pillar settings [string]   
 `BaseImportURL="yourURL"`       -> Must be raw. address to GitHub which contains your Dino list [string]   
 `CryoSelection="0 or 1"`        -> Switch to use 0= Vanilla Cryo or 1= Dino Depot Kryo [string]   
-`CryoAsDefault="0 or 1"`        -> Switch to use 1= Cryo is default for User or 0= it isnt [string]    
+`CryoAsDefault="0 or 1"`        -> Switch to use 1= Cryo is default for User or 0= it isnt [string]     
+
+
+***
+
+# Blueprint paths   
+> Normal
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Normal.PrimalItemStructure_Idino_Normal`
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Normal_Color.PrimalItemStructure_Idino_Normal_Color`
+> Advance
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Advance.PrimalItemStructure_Idino_Advance`
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Advance_Color.PrimalItemStructure_Idino_Advance_Color`
+> Wild
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Wild.PrimalItemStructure_Idino_Wild`
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Wild_Color.PrimalItemStructure_Idino_Wild_Color`
+> Event
+* `/I-Dino/PrimalItem/PrimalItemStructure_Idino_Event.PrimalItemStructure_Idino_Event`
+> DinoGun
+* `/I-Dino/Weapon/PrimalItem_WeaponDinoGun.PrimalItem_WeaponDinoGun`
+* `/I-Dino/Weapon/PrimalItemAmmo_DinoColor.PrimalItemAmmo_DinoColor`
