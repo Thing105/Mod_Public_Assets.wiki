@@ -137,9 +137,8 @@ However, this is not possible on all dedicated servers.
 # Cryo selection
 > You can find the selection for the cryo of your choice in the Base Settings.   
 The following Cryos are currently supported:
-* Vanilla Cryo= Fully supported
-* Dinoball from Dino Depot [see here](https://www.curseforge.com/ark-survival-ascended/mods/dino-depot)= Partly supported   
-Vanilla Cryo is enforced when special settings are set for the Event Pillar and when Alpha and Boss Dinos are issued.
+* Vanilla Cryo
+* Dinoball from Dino Depot [see here](https://www.curseforge.com/ark-survival-ascended/mods/dino-depot)
 
 ***
 
