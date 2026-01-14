@@ -129,7 +129,8 @@ The "Set Import from Preset" button in the green box in the image above creates 
 
 The "Download" button downloads the settings from the current preset (red box at the top). No token is required for this, but the preset fields must be filled in correctly.   
 
-> There are no delays when downloading directly via the user interface and enabled "with Header".   
+> There are no delays when downloading directly via the user interface and enabled "with Header".
+However, this is not possible on all dedicated servers.   
 
 ***
 
@@ -178,6 +179,10 @@ Here you will find the complete list of all spawn codes for your own use.
 > DinoGun
 * `cheat GFI PrimalItem_WeaponDinoGun 1 0 0`
 * `cheat GFI PrimalItemAmmo_DinoColor 1 0 0`
+> Saddler
+* `cheat GFI PrimalItem_Idino_Saddler 1 0 0`
+> Saddler+
+* `cheat GFI PrimalItem_Idino_SaddlerPlus 1 0 0`
 
 ***    
 # GameUserSettings.ini
@@ -211,3 +216,7 @@ For presetup your server instance you can use the following options:
 > DinoGun
 * `/I-Dino/Weapon/PrimalItem_WeaponDinoGun.PrimalItem_WeaponDinoGun`
 * `/I-Dino/Weapon/PrimalItemAmmo_DinoColor.PrimalItemAmmo_DinoColor`
+> Saddler
+* `/I-Dino/PrimalItem/PrimalItem_Idino_Saddler.PrimalItem_Idino_Saddler`
+> Saddler+
+* `/I-Dino/PrimalItem/PrimalItem_Idino_SaddlerPlus.PrimalItem_Idino_SaddlerPlus`
