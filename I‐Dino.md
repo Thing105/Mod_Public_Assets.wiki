@@ -1,5 +1,16 @@
 # Overview
 > Pillars are not taken any damage and can only pick up its not possible to destroy or grind them. Also not craftable.  
+> Saddler are grindable or craftable.  
+
+## Saddler's
+> There are two different types of pillars that you can fill in according to your own preferences.
+Saddler are consumable items that allow you to select a Dino saddle. (If they have an Engramm Entrie)
+
+## Saddler
+<img width="70" height="76" alt="image" src="https://github.com/user-attachments/assets/1fceebdb-040d-4cc0-ae86-18db2d050cac" />
+
+## Saddler+
+<img width="67" height="73" alt="image" src="https://github.com/user-attachments/assets/cf36f09c-abbc-40a1-b71d-c2d24b971666" />
 
 ## Pillars
 > There are four different types of pillars that you can fill in according to your own preferences. The base pillars are available in two versions: with and without colour selection.   
@@ -39,6 +50,16 @@ The DinoGun have two different function depending on the ammo used.
 ### LevelUp 
 (default ammo)  
 After selecting a status and firing at a dino with free LevelUp points, the selected status will be filled with the available LevelUp points. No ammon is used.
+
+### Renamer
+(default ammo)  
+There are two possible modes (selectable via the DinoGun's multiuse function).
+No ammon is used.
+
+- Stats: Up to four stats can be set as dino names with base points and/or mutation. The stats to be displayed can be freely selected.
+- Name: Up to 14 freely selectable names (maximum 24 characters) can be defined, which can then be selected via the multiuse function.
+
+Settings can be configured in the context menu (right mouse button) in the player inventory on the DinoGun item under Setup.
 
 ### ColorAmmo
 (not cratable or grindable)   
@@ -97,7 +118,7 @@ The "Set Import from Preset" button in the green box in the image above creates 
 
 The "Download" button downloads the settings from the current preset (red box at the top). No token is required for this, but the preset fields must be filled in correctly.   
 
-> There are no delays when downloading directly via the user interface.   
+> There are no delays when downloading directly via the user interface and enabled "with Header".   
 
 ***
 
