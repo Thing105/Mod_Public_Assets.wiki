@@ -1,6 +1,7 @@
 # Overview
 > Pillars are not taken any damage and can only pick up its not possible to destroy or grind them. Also not craftable.  
-> Saddler are grindable or craftable.  
+
+> Saddler are not grindable or craftable.  
 
 ## Saddler's
 > There are two different types of pillars that you can fill in according to your own preferences.
