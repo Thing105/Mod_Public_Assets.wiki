@@ -194,7 +194,8 @@ For presetup your server instance you can use the following options:
 `[Idino]`   
 `WebhookURL="yourWebhook"`      -> Set your webhook to get messages for created Dinos [string]   
 `SettingsImportURL="yourURL"`   -> Must be raw. address to GitHub which contains specific pillar settings [string]   
-`BaseImportURL="yourURL"`       -> Must be raw. address to GitHub which contains your Dino list [string]   
+`BaseImportURL="yourURL"`       -> Must be raw. address to GitHub which contains your Dino list [string]
+`SaddlerImportURL="yourURL"`    -> Must be raw. address to GitHub which contains your Saddler list [string]     
 `CryoSelection="0 or 1"`        -> Switch to use 0= Vanilla Cryo or 1= Dino Depot Kryo [string]   
 `CryoAsDefault="0 or 1"`        -> Switch to use 1= Cryo is default for User or 0= it isnt [string]     
 
