@@ -76,7 +76,8 @@ When GCM is activated, any dino can be colored.
 > To open the settings, you must have GCM on. You can access the settings from the multi-use of any pillar.   
 Basically there are to different kind of "Dinolist" both of them can be uploaded to GitHub for share within cluster:
 1. Dinolist or Baselist -> that is a complete list on Dinos where you pick your dino on Admin direct spawn or in Pillar settings  
-2. Pillarlist or Settinglist -> that list include all of your custom dinosettings for each pillar    
+2. Pillarlist or Settinglist -> that list include all of your custom dinosettings for each pillar
+3. Saddlerlist -> that list include all of your custom Saddlesettings.    
 
 Other Settings like GitHub settings are only saved on particular server they will **NOT** send to GitHub.
 
@@ -104,6 +105,14 @@ On the right side you can remove a single dino from selection.
 * Selection max. points= Quantity assigned when selecting a status.
 * Stages= The stages can be used to control a reduction after selecting a status. At chosen Stat specifies after how many selected statuses the stage takes effect, Reduce Points is the number by which the maximum points are reduced. The reduced value is then the new maximum points value.   
 
+### Saddler Settings
+> After adding a dino to the list you can set settings on each dino.
+
+All available saddle engrams for the corresponding dino are displayed. The saddles can be duplicated for different values or removed.
+If several saddles are available, the user can scroll through them when consuming the item.
+Only if the checkbox next to ‘For Saddler Plus’ is selected will these be displayed in the Saddler+ UI. 
+<img width="999" height="642" alt="image" src="https://github.com/user-attachments/assets/bc10341f-d100-4433-a94d-fd49761f3517" />
+  
  
 ## Base Settings
 > These settings apply to all settings. In addition to the basic settings, which can also be entered directly via the GUS, up to three presets can be predefined here. 
