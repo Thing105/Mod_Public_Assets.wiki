@@ -220,3 +220,10 @@ For presetup your server instance you can use the following options:
 * `/I-Dino/PrimalItem/PrimalItem_Idino_Saddler.PrimalItem_Idino_Saddler`
 > Saddler+
 * `/I-Dino/PrimalItem/PrimalItem_Idino_SaddlerPlus.PrimalItem_Idino_SaddlerPlus`
+
+# ScriptCommands  
+There are two cheat commands in the mod:
+> Admin Spawner: this allows you to generate a freely customisable dino, the available dinos depend on the Baselist
+* `cheat ScriptCommand idino admin`
+> Opening the settings takes you straight to the mod’s default settings
+* `cheat ScriptCommand idino settings`
